@@ -1,0 +1,51 @@
+00:27:12.564 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+00:27:12.767 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+00:27:13.580 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+00:27:16.709 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+00:27:16.776 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+00:55:21.763 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+00:55:21.788 [main] ERROR testCases.TC_AccountRegistration - Test Failed
+01:06:02.294 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:09:38.077 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:09:38.281 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:09:38.909 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:09:41.403 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:09:41.450 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:14:26.646 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:14:26.834 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:14:27.457 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:14:30.129 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:14:30.171 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:14:47.959 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:14:48.075 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:14:49.689 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:14:51.936 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:15:12.163 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:15:12.359 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:15:13.232 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:15:15.700 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:15:15.731 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:16:21.988 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:16:22.243 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:16:23.131 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:16:26.262 [TestNG-tests-2] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:16:27.064 [TestNG-tests-2] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:16:28.078 [TestNG-tests-2] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:16:28.297 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:16:28.400 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:16:31.566 [TestNG-tests-2] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:16:32.188 [TestNG-tests-2] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:16:33.998 [TestNG-tests-3] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:16:34.357 [TestNG-tests-3] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:16:35.281 [TestNG-tests-3] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:16:36.824 [TestNG-tests-3] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:16:36.878 [TestNG-tests-3] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+01:38:48.344 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+01:38:48.521 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+01:38:49.239 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+01:38:52.023 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+01:38:52.071 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+14:53:36.636 [main] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+14:53:36.844 [main] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+14:53:37.458 [main] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+14:53:39.115 [main] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 

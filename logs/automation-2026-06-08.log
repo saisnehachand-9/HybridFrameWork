@@ -1,0 +1,45 @@
+14:53:39.163 [main] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+14:57:42.115 [main] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+15:01:36.203 [main] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+15:01:38.845 [main] INFO  testCases.TC_Login - ******** Finished TC_LoginTest **********
+13:01:11.573 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:01:15.062 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+13:01:15.068 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:01:18.256 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+13:01:18.262 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:01:30.100 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+13:14:47.445 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:14:50.578 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+13:14:50.586 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:14:53.078 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+13:14:53.097 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Starting TC_LoginDataDrivenTest *******************
+13:15:03.849 [main] INFO  testCases.TC_LoginDataDrivenTest - ********* Finished TC_LoginDataDrivenTest *******************
+20:01:40.669 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+20:01:40.919 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+20:01:42.784 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+20:01:46.284 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+20:01:46.325 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+20:01:54.124 [TestNG-tests-1] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+20:02:01.400 [TestNG-tests-1] INFO  testCases.TC_Login - ******** Finished TC_LoginTest **********
+20:02:04.307 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+20:02:04.494 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+20:02:06.027 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+20:02:09.166 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+20:02:09.211 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+20:02:20.156 [TestNG-tests-1] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+20:02:24.727 [TestNG-tests-1] INFO  testCases.TC_Login - ******** Finished TC_LoginTest **********
+20:02:46.744 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+20:02:46.920 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+20:02:48.877 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+20:02:51.894 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+20:02:51.928 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+20:03:00.758 [TestNG-tests-1] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+20:03:06.643 [TestNG-tests-1] INFO  testCases.TC_Login - ******** Finished TC_LoginTest **********
+20:14:14.358 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
+20:14:14.591 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  clicked on Register Link 
+20:14:16.144 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Providing customer details 
+20:14:19.145 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Validating Expected Message 
+20:14:19.189 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration - *** Test TC_AccountRegistration Execution got Finished ***
+20:14:27.101 [TestNG-tests-1] INFO  testCases.TC_Login - ************ TestCase VerifyLogin started its Execution **********
+20:14:31.976 [TestNG-tests-1] INFO  testCases.TC_Login - ******** Finished TC_LoginTest **********
+15:17:00.028 [TestNG-tests-1] INFO  testCases.TC_AccountRegistration -  Test Case Started its Execution 
